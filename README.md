@@ -3,7 +3,7 @@
 </div>
 
 * 🎓 Sou estudante de Ciência da Computação. Apaixonada por estudar e aprender!
-* 🚀 Minha meta no momento é um estágio na área de desenvolvimento 🚀
+* 🚀 Minha meta no momento é evoluir na área de desenvolvimento 🚀
 * 🧟‍♀️ Assim como uma boa gamer sobrevivente em Project Zomboid, pretendo sobreviver nesse mundo vasto de Devs me destacando com minha habilidade única suprema que é "nunca desistir" ✨
 
 <br>
