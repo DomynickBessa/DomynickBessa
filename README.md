@@ -2,9 +2,8 @@
   <h2>Olá!! ✨ Eu sou a Domynick Bessa ✨ 👋</h2>
 </div>
 
-* 🎓 Sou estudante de Ciência da Computação. Apaixonada por estudar e aprender!
-* 🚀 Minha meta no momento é evoluir na área de desenvolvimento 🚀
-* 🧟‍♀️ Assim como uma boa gamer sobrevivente em Project Zomboid, pretendo sobreviver nesse mundo vasto de Devs me destacando com minha habilidade única suprema que é "nunca desistir" ✨
+* Sou estudante de Ciência da Computação. Apaixonada por estudar e aprender!
+* Minha meta no momento é evoluir na área de desenvolvimento
 
 <br>
 
