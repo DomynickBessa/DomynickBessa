@@ -1,28 +1,26 @@
-<div align="center">
-  <h2>Olá!! ✨ Eu sou a Domynick Bessa ✨ 👋</h2>
-</div>
+## Olá, eu sou a Domynick
 
-* Sou estudante de Ciência da Computação. Apaixonada por estudar e aprender!
-* Minha meta no momento é evoluir na área de desenvolvimento
+Desenvolvedora **backend** em Curitiba, trabalhando com **Node.js** e **TypeScript** no dia a dia.
 
-<br>
+- Desenvolvedora de Software na **MindTech**, criando APIs REST para uma plataforma de IoT
+- Cursando **Ciência da Computação** (UNINTER) · Formada em **Desenvolvimento Web Full Stack** pela Trybe
+- Estudando atualmente: arquitetura de APIs, testes automatizados e Redis
 
-<div align="center">
-  <a href="https://domynickbessa.github.io/portfolioPessoal/" target="_blank">
-    <img src="https://img.shields.io/badge/Acesse_meu_Portfólio_Pessoal-000000?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</div>
+### Tecnologias
 
-<br>
+<p>
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express" title="Express" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" alt="Prisma" title="Prisma" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" title="Redis" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" alt="Vitest" title="Vitest" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" />
+  <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" />
+</p>
 
-<div align="center" style="display: inline-block">
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-plain-wordmark.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" />
-  <img align="center" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg" />
-</div>
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/domynick-bessa) · [domynickbessa@gmail.com](mailto:domynickbessa@gmail.com)
